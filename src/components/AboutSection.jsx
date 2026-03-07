@@ -51,7 +51,7 @@ export const AboutSection = () => {
               </a>
 
               <a
-                href="/Ayush.pdf"
+                href="/Ayushrsm.pdf"
                 download
                 className="inline-flex items-center justify-center px-8 py-3 rounded-full 
                 border border-cyan-400 text-cyan-400 

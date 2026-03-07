@@ -117,14 +117,14 @@ export const ProjectsSection = () => {
 
                 {/* Links */}
                 <div className="flex items-center gap-5">
-                  <a
+                  {/* <a
                     href={project.demoUrl}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="flex items-center gap-1 text-gray-400 hover:text-cyan-400 transition-colors"
                   >
                     <ExternalLink size={18} />
-                  </a>
+                  </a> */}
 
                   <a
                     href={project.githubUrl}
